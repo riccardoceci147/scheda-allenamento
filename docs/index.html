@@ -3,6 +3,7 @@
 <title>Scheda allenamento</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -71,6 +72,7 @@ dialog{border:0;border-radius:28px;background:#1f1f22;color:#fff;width:min(480px
 dialog form{display:grid;grid-template-columns:1fr 1fr;gap:12px}dialog label{font-size:14px;color:var(--mute)}dialog label input,dialog label textarea{color:#fff;font-size:16px}.f{grid-column:1/-1}
 #ts{position:fixed;left:50%;translate:-50%;top:12px;z-index:9;background:#f2f2f5;color:#000;padding:11px 18px;border-radius:24px;width:max-content;max-width:90vw;font-weight:500}
 [data-d=b]{--c:#e47f24}
+.gl{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;color:#fff;text-decoration:none;text-align:center}.ge{color:#ffb4ab}.gw{box-shadow:inset 0 0 0 1.5px #ffb4ab}dialog form p{margin:0}
 .bw>.fx:first-child{width:100%;padding:0;min-height:32px;text-align:left}.bw>.fx+.fx{margin-top:6px}.bw .sec{width:100%;margin-top:14px}.sk{width:120px;height:44px;flex:none}
 .bs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.bs .num{margin:2px 0}.bs .m{font-size:14px}
 .seg.s3{grid-template-columns:repeat(3,1fr)}
@@ -88,5 +90,5 @@ html{background:#000;-webkit-text-size-adjust:100%}button,.chips{-webkit-user-se
 <div id="app"><div class="w"><header class="hd"><h1>Riepilogo</h1></header></div></div>
 <div id="ft" hidden><div id="tm" hidden><i id="tp"></i><div><b id="tt" role="timer"></b><span id="tl"></span><button data-a="t15">+15 s</button><button data-a="tx">Salta</button></div></div><div class="w" id="nv" hidden></div><nav id="tb" aria-label="Sezioni" hidden></nav></div>
 <dialog id="dg"></dialog><div id="ts" role="status" hidden></div>
-<script src="local.js"></script><script src="moves.js"></script><script src="food.js"></script><script src="body.js"></script><script src="app.js"></script>
+<script src="local.js"></script><script src="moves.js"></script><script src="food.js"></script><script src="body.js"></script><script src="sync.js"></script><script src="app.js"></script>
 </body></html>

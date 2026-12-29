@@ -6,6 +6,16 @@ Si installa dalla pagina web (in Safari: Condividi, poi "Aggiungi alla schermata
 I dati inseriti restano sul telefono: qui ci sono solo il codice, la scheda e il piano pasti.
 Dalla pagina Storico si salva e si ripristina un file di backup.
 
+## Salvataggio automatico
+
+Dalla pagina Storico si può collegare un archivio **privato** su GitHub: ogni modifica viene copiata lì da sola
+e un telefono nuovo ritrova tutto appena viene collegato. Serve una chiave di accesso (fine-grained personal access token)
+valida solo per quell'archivio, con il permesso "Contents: Read and write". La chiave resta sul dispositivo.
+
+Nell'archivio ogni documento è un file `dati/<raccolta>/<id>.json`. Tra due versioni vince la più recente (campo `u`);
+un documento eliminato lascia il segno `{"x":1,"u":momento}`. L'app rifiuta di inviare dati a un archivio pubblico.
+Il codice è in `docs/sync.js`.
+
 ## Cartelle
 
 - `docs/` è l'app così come viene pubblicata.
